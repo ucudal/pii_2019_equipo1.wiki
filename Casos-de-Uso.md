@@ -1,5 +1,3 @@
-# Casos de uso: 
-
 ## Que tiene que hacer el programa:
 
 * Crear, dar de baja y alta Client
