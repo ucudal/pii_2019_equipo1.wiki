@@ -1,1 +1,1 @@
-![](https://ibb.co/ZGCSpLq)
+![Organigrama](https://i.ibb.co/5GVkgMb/Index.png)
