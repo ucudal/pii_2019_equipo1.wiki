@@ -1,4 +1,4 @@
-## Que pueden hacer los usuarios:
+## Qué pueden hacer los usuarios:
 
 Técnico:
 * Puede crear un usuario, ver sus evaluaciones y proyectos.
@@ -11,7 +11,7 @@ Administrador:
 * Ver lista rankeada de Tecnicos. 
 * Modificar roles de técnicos.
 
-## Que tiene que hacer el programa:
+## Qué tiene que hacer el programa:
 
 * Crear, dar de baja y alta Client
   
@@ -29,10 +29,10 @@ Administrador:
   
   Al crear Project se define: lista Roles requeridos, Cliente, HourLoad
 * Aprobar Project
-* Vincular proyecto a Tecnico
+* Vincular proyecto a Técnico
 * Dar por finalizado Project
 * Crear Feedback
 * Calcular Compensation
-* Crear lista ordenada de tecnicos de acuerdo a distintos criterios
+* Crear lista ordenada de técnicos de acuerdo a distintos criterios
 * Modificar Roles en Technician
 * Persistir estado del programa
