@@ -21,6 +21,7 @@ la lista Roles de los objetos Technician.
 
 Esta clase tiene el objetivo de contener los atributos que describen la participación, o potencial
 participación, de un estudiante en proyectos. Es una clase derivada de User.
+Esta compuesta por una lista de objetos Role y atributos de User.
 
 ### Clase Role:
 
@@ -43,21 +44,20 @@ relevante respecto a un proyecto "de la vida real". Al mismo tiempo este tipo
 impone métodos para reflejar en el estado del mismo, cambios en el proyecto
 "de la vida real".
 
-Es quien contiene los objetos Compensation y Feedback, porque estos utilizan atributos
-de Project, y al mismo tiempo Project conoce Client y Technician, que son quienes
-"quieren conocer" Compensation y Feedback.
+Tiene los componentes Compensation y Feedback, que utilizan atributos
+de Project para realizar operaciones asociadas a reseñas y compensaciones.
 
 ### Clase Compensation
 
-Esta clase contiene la lógica para el cálculo de la remuneración total.
+Los objetos de esta clase son componenetes de Project que contienen la lógica para el cálculo de la remuneración total.
 Este cálculo se hace en base a atributos contenidos en Project.
 
 ### Clase Feedback
 
-Esta clase contiene la lógica para resumir y agregar la información de cada
-FeedbackItem. La idea es que existan cuestionarios con preguntas y respuestas
-del 1 al 10. Feedback contiene todas estas preguntas y respuestas, en la forma de una lista
-de FeedbackItem.
+Los objetos de esta clase son componentes de Project, que contienen la información de la reseña del cliente.
+
+Tiene la responsabilidad de conocer cada FeedbackItem, que a sus vez contienen preguntas con una respuesta.
+Además tiene la responsabiliad de sumar cada FeedbackItem y devolver a Project un TotalScore. 
 
 ### Clase FeedbackItem
 
