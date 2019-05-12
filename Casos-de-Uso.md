@@ -1,13 +1,13 @@
 ## Que pueden hacer los usuarios:
 
-### Técnico: 
+ Técnico: 
 * Puede crear un usuario, ver sus evaluaciones y proyectos.
-### Cliente: 
+ Cliente: 
 * Puede crear un usuario, crear proyectos, crear evaluaciones, ver proyectos, finalizar proyectos
-### Administrador: 
-1. Dar de alta y baja usuarios, dar de alta y baja proyectos, asignar tecnicos y proyectos. 
-2. Ver lista rankeada de Tecnicos. 
-3. Modificar roles de técnicos.
+ Administrador: 
+* Dar de alta y baja usuarios, dar de alta y baja proyectos, asignar tecnicos y proyectos. 
+* Ver lista rankeada de Tecnicos. 
+* Modificar roles de técnicos.
 
 ## Que tiene que hacer el programa:
 
