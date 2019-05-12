@@ -21,7 +21,7 @@ la lista Roles de los objetos Technician.
 
 Esta clase tiene el objetivo de contener los atributos que describen la participación, o potencial
 participación, de un estudiante en proyectos. Es una clase derivada de User.
-Esta compuesta por una lista de objetos Role y atributos de User.
+Está compuesta por una lista de objetos Role y atributos de User.
 
 ### Clase Role:
 
@@ -46,6 +46,8 @@ impone métodos para reflejar en el estado del mismo, cambios en el proyecto
 
 Tiene los componentes Compensation y Feedback, que utilizan atributos
 de Project para realizar operaciones asociadas a reseñas y compensaciones.
+Se delega la responsabilidad de los cálculos en Feedback y Compensation, con el objetivo de que la única razón de
+cambio en Project sean cambios en la represtanción del estado de un proyecto, y no los cálculos de sus componentes.
 
 ### Clase Compensation
 
@@ -68,4 +70,6 @@ Los objetos de esta clase tienen una pregunta y una respueta rankeada del 1 al 1
 Esta clase tiene el objetivo de contener la lógica que procesa información
 de evaluaciones y técnicos para devolver una lista ordenada de técnicos.
 Podría implementarse también como una interfaz IRanking, con el objetivo de que 
-las clases Ranking que implementen el tipo IRanking contengan criterios distintos.
+las clases que implementen el tipo IRanking, devuelvan de manera polimórfica listas elaboradas 
+con distintos criterios. Además, si se respeta el principio de sustición de Liskov, podría alternarse
+entre criterios fácilmente.
