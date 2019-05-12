@@ -1,10 +1,10 @@
 ## Que pueden hacer los usuarios:
 
- Técnico: 
+Técnico:
 * Puede crear un usuario, ver sus evaluaciones y proyectos.
- Cliente: 
+Cliente:
 * Puede crear un usuario, crear proyectos, crear evaluaciones, ver proyectos, finalizar proyectos
- Administrador: 
+Administrador:
 * Dar de alta y baja usuarios, dar de alta y baja proyectos, asignar tecnicos y proyectos. 
 * Ver lista rankeada de Tecnicos. 
 * Modificar roles de técnicos.
