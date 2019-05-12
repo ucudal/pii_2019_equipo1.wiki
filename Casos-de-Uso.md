@@ -2,8 +2,10 @@
 
 Técnico:
 * Puede crear un usuario, ver sus evaluaciones y proyectos.
+
 Cliente:
 * Puede crear un usuario, crear proyectos, crear evaluaciones, ver proyectos, finalizar proyectos
+
 Administrador:
 * Dar de alta y baja usuarios, dar de alta y baja proyectos, asignar tecnicos y proyectos. 
 * Ver lista rankeada de Tecnicos. 
