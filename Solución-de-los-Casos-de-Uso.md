@@ -13,7 +13,7 @@
   El cliente ingresa Name, LastName y MailAddresss en un formulario de la clase Page.
   Con la información del formulario de la clase Page se crea  el objeto Client.
   DBContext persiste el objeto Client.
-  El administrador ve por medio de un objeto Page la lista de Client por aprobar.
+  El administrador vé por medio de un objeto Page la lista de Client por aprobar.
   El administrador, por medio de Page y el objeto Administrator, activa el objeto Client.
   El administrador también puede desactivar Client de la misma manera.
   DBContext persiste este cambio.
