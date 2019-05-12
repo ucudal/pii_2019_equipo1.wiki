@@ -14,7 +14,7 @@ o administradores.
 El objetivo de esta clase es administrar el vínculo entre Client y Technician por medio
 de Project.
 Es una clase derivada de Person, al igual que User. Esta clase impone un tipo con
-operaciones para dar de baja/alta proyectos y usuarios, asignar tecnicos a proyectos y modificar
+operaciones para dar de baja/alta proyectos y usuarios, asignar técnicos a proyectos y modificar
 la lista Roles de los objetos Technician.
 
 ### Clase Technician
@@ -27,14 +27,14 @@ Está compuesta por una lista de objetos Role y atributos de User.
 
 Esta clase tiene el objetivo de contener la descripción de una función a cumplir en
 un proyecto. Esta descripción consiste de un Level (avanzado, básico) y una
-descripción (Sonidista, Coreografo, etc)
+descripción (Sonidista, Coreógrafo, etc)
 
 ### Clase Client
 
 Esta clase impone un tipo con las operaciones a realizar por un usuario cliente.
 Es por medio de esta clase que el usuario ingresa la información requerida para
 crear un objeto Project. Siguiendo esta misma lógica, esta clase también es la que
-crea objetos Feedback y envia un mensaje a Project para cambiar su estado a
+crea objetos Feedback y envía un mensaje a Project para cambiar su estado a
 completado.
 
 ### Clase Project
